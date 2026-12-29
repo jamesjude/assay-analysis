@@ -1,0 +1,4 @@
+replicate	sample	input_reads	spanning	eligible	expected_junction	editing_percent
+1	RS26B-S006	4163	4110	3865	228	5.899094437
+2	RS26B-S003	3408	3342	3096	167	5.394056848
+3	RS26B-S016	3879	3811	3575	266	7.440559441
